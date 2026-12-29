@@ -69,7 +69,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                 <div class="card-body p-4">
                 <div class="text-center mb-3">
                 <i class="bi bi-person-circle h1 display-4 text-success"></i>
-                <p class="fw-semibold mb-1">Rumah Hammam</p>
+                <p> welcome to Rumah Hammam</p>
                 <hr />
               </div>
 
